@@ -27,13 +27,13 @@ The project demonstrates the basic architecture of a text-to-image system, combi
 
 ## 📁 Project Structure
 
-Text-to-Image-Generator/
-│
-├── client/ # Frontend application
-├── server/ # Backend API and image generation logic
-├── .gitignore
-├── package.json # Root project configuration
-└── README.md
+    Text-to-Image-Generator/
+        ├── client/          # Frontend application
+        ├── server/          # Backend API and image generation logic
+        ├── .gitignore
+        ├── package.json     # Root project configuration
+        └── README.md
+
 
 
 
@@ -57,7 +57,7 @@ cd Text-to-Image-Generator
 ```
 
 
-2. Install dependencies
+### 2. Install dependencies
 
   If client and server are separate:
   
@@ -67,7 +67,7 @@ cd Text-to-Image-Generator
   npm install
 
 
-3.Running the Project
+### 3.Running the Project
   Start the backend server
   cd server
   npm start
@@ -77,5 +77,5 @@ cd Text-to-Image-Generator
   npm start
   
   
-  After both are running, open the browser at the URL shown in the terminal
-  (commonly http://localhost:3000).
+After both are running, open the browser at the URL shown in the terminal
+(commonly http://localhost:3000).
