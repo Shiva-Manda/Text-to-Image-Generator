@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "react-toastify": "^11.0.5"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+  "scripts": {
+  "start": "concurrently \"npm run server\" \"npm run client\"",
+  "server": "cd server && npm start",
+  "client": "cd client && npm start"
+}
+
+}
